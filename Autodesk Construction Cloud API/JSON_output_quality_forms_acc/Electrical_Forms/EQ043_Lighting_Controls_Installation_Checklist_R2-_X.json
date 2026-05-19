@@ -1,0 +1,536 @@
+{
+  "source_file": "Lighting Controls Installation Checklist_R2- XXXX.xlsx",
+  "template_name": "LIGHTING CONTROLS INSTALLATION CHECKLIST",
+  "metadata_fields": [
+    {
+      "key": "project",
+      "type": "text"
+    },
+    {
+      "key": "project_no",
+      "type": "text"
+    },
+    {
+      "key": "location_area",
+      "type": "text"
+    },
+    {
+      "key": "drawing_ref",
+      "type": "text"
+    },
+    {
+      "key": "plant_system_ref",
+      "type": "text"
+    },
+    {
+      "key": "date",
+      "type": "date"
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "section": null,
+      "question": "Confirm all equipment & control boxes are installed and located as agreed",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 2,
+      "section": null,
+      "question": "Confirm all networks and \"Bus\" cables are installed, terminated & free of faults",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 3,
+      "section": null,
+      "question": "Confirm Correct Polarity on Bus Cable",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 4,
+      "section": null,
+      "question": "Confirm Network loading checks",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 5,
+      "section": null,
+      "question": "Confirm correct type of cable glands used and glanded properly",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 6,
+      "section": null,
+      "question": "Confirm all wiring is neat and tidy",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 7,
+      "section": null,
+      "question": "Confirm terminations are complete",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 8,
+      "section": null,
+      "question": "Confirm all lights are plugged into ceiling control boxes and correct channels",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 9,
+      "section": null,
+      "question": "Confirm power is available",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 10,
+      "section": null,
+      "question": "Confirm all lighting circuits have been tested and lamps installed",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 11,
+      "section": null,
+      "question": "Confirm PC is available and operational",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 12,
+      "section": null,
+      "question": "Confirm system  is available for commissioning",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 13,
+      "section": null,
+      "question": "Confirm As Installed Drawings are marked up & verified on site",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 14,
+      "section": null,
+      "question": "Confirm all cables installed on correct containment",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

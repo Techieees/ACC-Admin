@@ -1,0 +1,608 @@
+{
+  "source_file": "Plant Installation Checklist_R2- XXXX.xlsx",
+  "template_name": "PLANT INSTALLATION CHECKLIST",
+  "metadata_fields": [
+    {
+      "key": "project",
+      "type": "text"
+    },
+    {
+      "key": "project_no",
+      "type": "text"
+    },
+    {
+      "key": "location_area",
+      "type": "text"
+    },
+    {
+      "key": "drawing_ref",
+      "type": "text"
+    },
+    {
+      "key": "plant_system_ref",
+      "type": "text"
+    },
+    {
+      "key": "date",
+      "type": "date"
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "section": null,
+      "question": "Confirm Plant is in correct and final location",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 2,
+      "section": null,
+      "question": "Confirm Plant identification reference",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 3,
+      "section": null,
+      "question": "Confirm plant is fitted and installed correctly",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 4,
+      "section": null,
+      "question": "Confirm Electrical Isolation Point is in correct location",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 5,
+      "section": null,
+      "question": "Confirm no access hatches or maintenance points are obstructed",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 6,
+      "section": null,
+      "question": "No mechanical damage or leaks to plant item",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 7,
+      "section": null,
+      "question": "Terminal boxes correct",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 8,
+      "section": null,
+      "question": "Confirm I.P. Glanding of cables used",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 9,
+      "section": null,
+      "question": "Confirm cable glands are tight",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 10,
+      "section": null,
+      "question": "Confirm cable terminations are tight and correct for starting type",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 11,
+      "section": null,
+      "question": "Confirm BMS Connections are complete",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 12,
+      "section": null,
+      "question": "Confirm all spare cores are identified and left in an acceptable manner",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 13,
+      "section": null,
+      "question": "Earthing correct and secure",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 14,
+      "section": null,
+      "question": "All labelling and warning marks correctly installed and visible",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 15,
+      "section": null,
+      "question": "Personal protection installed i.e. belt guards , etc.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 16,
+      "section": null,
+      "question": "Confirm final connections isolate vibration transfer",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

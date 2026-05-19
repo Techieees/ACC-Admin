@@ -1,0 +1,824 @@
+{
+  "source_file": "Roof Membrane Checklist_R1- XXXX.xlsx",
+  "template_name": "ROOF MEMBRANE CHECKLIST",
+  "metadata_fields": [
+    {
+      "key": "project",
+      "type": "text"
+    },
+    {
+      "key": "project_no",
+      "type": "text"
+    },
+    {
+      "key": "location_area",
+      "type": "text"
+    },
+    {
+      "key": "drawing_ref",
+      "type": "text"
+    },
+    {
+      "key": "plant_system_ref",
+      "type": "text"
+    },
+    {
+      "key": "date",
+      "type": "date"
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "section": null,
+      "question": "Verification of Roof decking",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 2,
+      "section": null,
+      "question": "Metal Deck free from debris, swarf or loose material",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 3,
+      "section": null,
+      "question": "Installation of FM approved Cement Board and each panel fully fixed",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 4,
+      "section": null,
+      "question": "Panels laid to correct alignment and staggered as manufacturers requirements",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 5,
+      "section": null,
+      "question": "Inspection of Cement board ensuring clean and dry",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 6,
+      "section": null,
+      "question": "Installation of Self adhesive Vapour barrier",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 7,
+      "section": null,
+      "question": "Seal barrier around fasteners and remove any air pockets",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 8,
+      "section": null,
+      "question": "Overlapping at a minimum 150mm of vapour barrier with edges turned up",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 9,
+      "section": null,
+      "question": "Fixing of Paratherm T with Tube fasteners ensuring on clean dry surface",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 10,
+      "section": null,
+      "question": "Lay diagonnally across corrugated lines, butting the joints ensuring no gaps",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 11,
+      "section": null,
+      "question": "Close all vertical or horizontal gaps with approved Insualtion",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 12,
+      "section": null,
+      "question": "Provide a 30mm thick insulation upstand around perimeter of the roof on the internal façade of parapets",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 13,
+      "section": null,
+      "question": "Inspection and verification of Insulation prior to waterproof membrane",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 14,
+      "section": null,
+      "question": "Installation of Bituminous Primer on clean dry surface",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 15,
+      "section": null,
+      "question": "Ensure temperature is controlled and not overheated",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 16,
+      "section": null,
+      "question": "Allow 3 hours to dry prior to installation of membrane",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 17,
+      "section": null,
+      "question": "Laying of Bitumen membrane sheets",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 18,
+      "section": null,
+      "question": "Sheets overlapping as specified by manufacture",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 19,
+      "section": null,
+      "question": "Bonding of Bitumen membrane sheets through heat fusion",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 20,
+      "section": null,
+      "question": "Both underlay and top layer installed as per manufacturers requirements",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 21,
+      "section": null,
+      "question": "All penetrations sealed",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 22,
+      "section": null,
+      "question": "Lightning protection installed as required",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

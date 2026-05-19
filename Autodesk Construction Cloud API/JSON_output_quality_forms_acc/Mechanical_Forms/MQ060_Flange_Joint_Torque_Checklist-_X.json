@@ -1,0 +1,536 @@
+{
+  "source_file": "Flange Joint & Torque Checklist- XXXX.xlsx",
+  "template_name": "FLANGE JOINT & TORQUE CHECKLIST",
+  "metadata_fields": [
+    {
+      "key": "project",
+      "type": "text"
+    },
+    {
+      "key": "project_no",
+      "type": "text"
+    },
+    {
+      "key": "location_area",
+      "type": "text"
+    },
+    {
+      "key": "drawing_ref",
+      "type": "text"
+    },
+    {
+      "key": "plant_system_ref",
+      "type": "text"
+    },
+    {
+      "key": "date",
+      "type": "date"
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "section": null,
+      "question": "Work specific method statement in place?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 2,
+      "section": null,
+      "question": "Are the Shop Drawings approved?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 3,
+      "section": null,
+      "question": "Drawings incorporates status B notes of the Technical Submittal?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 4,
+      "section": null,
+      "question": "Materials in compliance with the approved Technical Submittal?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 5,
+      "section": null,
+      "question": "Are Manufacturer / Client torque settings available for this installation?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 6,
+      "section": null,
+      "question": "Confirm both flanges are the correct type and size as specified in the approved drawing.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 7,
+      "section": null,
+      "question": "Confirm both flange faces are clean and damage free.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 8,
+      "section": null,
+      "question": "Confirm that the nut/bolt seating areas are clean, smooth and free of Paint.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 9,
+      "section": null,
+      "question": "Confirm that flanges are aligned and square to each other.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 10,
+      "section": null,
+      "question": "Confirm that the Gasket is clean, free of defects and correctly sized for the Flange.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 11,
+      "section": null,
+      "question": "Confirm that the fastners (bolts/nuts & washers) are in good condition and are the correct size and material as specified in the approved drawing.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 12,
+      "section": null,
+      "question": "Confirm gasket and fastners (bolts/nuts & washers) are installed correctly regarding position and orientation?",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 13,
+      "section": null,
+      "question": "Confirm all fastners have been torqued in accordance with Manufacturer / Client torque setting requirements.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 14,
+      "section": null,
+      "question": "Confirm all Fastners have been torque marked.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

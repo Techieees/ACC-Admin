@@ -1,0 +1,716 @@
+{
+  "source_file": "Underground Sprinkler Pipe Installation Checklist_R1- XXXX.xlsx",
+  "template_name": "SPRINKLER PIPE INSTALLATION CHECKLIST",
+  "metadata_fields": [
+    {
+      "key": "project",
+      "type": "text"
+    },
+    {
+      "key": "project_no",
+      "type": "text"
+    },
+    {
+      "key": "location_area",
+      "type": "text"
+    },
+    {
+      "key": "drawing_ref",
+      "type": "text"
+    },
+    {
+      "key": "plant_system_ref",
+      "type": "text"
+    },
+    {
+      "key": "date",
+      "type": "date"
+    }
+  ],
+  "items": [
+    {
+      "line_no": 1,
+      "section": null,
+      "question": "Pipe Run Location:",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 2,
+      "section": null,
+      "question": "Service Type:",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 3,
+      "section": null,
+      "question": "Excavation of Trench to required dimensions",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 4,
+      "section": null,
+      "question": "Trench Formation acceptable with no soft spots:  (HP)",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 5,
+      "section": null,
+      "question": "Install bedding material",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 6,
+      "section": null,
+      "question": "Install pipework, bends and fittings",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 7,
+      "section": null,
+      "question": "Pipe jointing acceptable as per manufacturers requirements",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 8,
+      "section": null,
+      "question": "Joint Cleanliness acceptable",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 9,
+      "section": null,
+      "question": "Pipework Alignment acceptable",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 10,
+      "section": null,
+      "question": "Vertical fittings are plumb",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 11,
+      "section": null,
+      "question": "Thrust Blocks installed as per detail",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 12,
+      "section": null,
+      "question": "Survey prior to backfill of pipe including all joints and junctions",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 13,
+      "section": null,
+      "question": "Air-testing prior to backfilling (See Air-test Record sheet)",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 14,
+      "section": null,
+      "question": "All open ends capped to avoid debris entering",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 15,
+      "section": null,
+      "question": "Pipe surround as per construction drawings",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 16,
+      "section": null,
+      "question": "Backfilling to level",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 17,
+      "section": null,
+      "question": "Laying of Service marker tape between 300-400mm from crown.",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 18,
+      "section": null,
+      "question": "Compaction of material in allowable layer depths",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "line_no": 19,
+      "section": null,
+      "question": "Attach location plan",
+      "response_fields": [
+        {
+          "key": "status",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No",
+            "N/A"
+          ]
+        },
+        {
+          "key": "correct_and_completed",
+          "type": "choice",
+          "choices": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "key": "initial",
+          "type": "text"
+        },
+        {
+          "key": "item_date",
+          "type": "date"
+        },
+        {
+          "key": "comments",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

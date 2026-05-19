@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="https://cdn.autodesk.io/favicon.ico">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://unpkg.com/inspire-tree-dom@4.0.6/dist/inspire-tree-light.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap-table@1.22.2/dist/bootstrap-table.min.css">
+    <link rel="stylesheet" href="/main.css">
+
+    <!-- Scripts -->
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+    <script src="https://unpkg.com/inspire-tree@4.3.1/dist/inspire-tree.js"></script>
+    <script src="https://unpkg.com/inspire-tree-dom@4.0.6/dist/inspire-tree-dom.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/bootstrap-table@1.22.2/dist/bootstrap-table.min.js"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+
+    <!-- App -->
+    <script src="/main.js" type="module"></script>
+
+    <title>Autodesk Platform Services: ACC Administrator</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header">
+        <img class="logo" src="https://cdn.autodesk.io/logo/black/stacked.png" alt="Autodesk Platform Services">
+        <span class="title"> <b>❤️ CTS_VDC_Services_Dublin_ACC Administrator Florian_You are the boss baby ❤️ </b></span>
+        <button id="login" style="visibility: hidden;">Login</button>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+        <div id="tree"></div>
+    </div>
+
+    <!-- TABLE AREA -->
+    <div id="table">
+
+        <!-- Tabs -->
+        <ul id="adminTableTabs" class="nav nav-tabs"></ul>
+
+        <!-- 🔵 TOOLBAR (YENİ) -->
+        <div id="tableToolbar" style="margin:10px 0;">
+            <button id="btnExport" class="btn btn-default">
+                <span class="glyphicon glyphicon-export"></span>
+            </button>
+
+            <button id="btnImport" class="btn btn-default">
+                <span class="glyphicon glyphicon-import"></span>
+            </button>
+        </div>
+
+        <!-- Table -->
+        <table id="accTable" class="table-striped table-bordered table-hover"></table>
+
+        <!-- Loading -->
+        <div id="loadingoverlay">
+            <div class="cv-spinner">
+                <span class="spinner"></span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
